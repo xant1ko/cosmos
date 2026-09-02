@@ -1,0 +1,54 @@
+* {
+    margin: 0px;
+    padding: 0%;
+    box-sizing: border-box;
+}
+body {
+  background-color: #000;
+  color: #ffffff;
+}
+
+:root {
+  --transition: 1.05s cubic-bezier(.2, .62, .18, 1);
+}
+.layers {
+  perspective: 1000px;
+  overflow: hidden;
+}
+.layers__container {
+  height: 100vh;
+  transform-style: preserve-3d;
+  transform: rotateX(var(--move-y)) rotateY(var(--move-x));
+  will-change: transform;
+  transition: transform var(--transition);
+}
+.layers__item {
+  position: absolute;
+  inset: -5vw;
+  background-size: cover;
+  background-position: center;
+}
+.layer-1 {
+  transform: translateZ(-300px); scale: 1.2;
+}
+.layer-2 {
+  transform: translateZ(-250px); scale: 2;
+}
+.saturn {
+  transform: translateZ(-149px); scale: 0.3;
+}
+.layer-4 {
+  transform: translateZ(-100px); scale: 0.3;
+}
+.layer-5 {
+  transform: translateZ(220px); scale: 0.8;
+}
+.layer-6 {
+  transform: translateZ(240px); scale: 0.8;
+}
+.layer-7 {
+  transform: translateZ(0px); scale: 1;
+}
+.layer-8 {
+  transform: translateZ(500px); scale: 0.5;
+}
